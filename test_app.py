@@ -7,4 +7,4 @@ class HomePageTest(unittest.TestCase):
             response = client.get("/")
 
             self.assertEqual(response.status_code, 200)
-            self.assertIn("Demo version 1", response.get_data(as_text=True))
+            self.assertIn("Demo version 2", response.get_data(as_text=True))
