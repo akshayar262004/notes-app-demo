@@ -1,4 +1,4 @@
-```yaml
+
 name: Notes App CI
 
 on:
@@ -29,4 +29,3 @@ jobs:
 
       - name: Run tests
         run: python -m unittest -v
-```
